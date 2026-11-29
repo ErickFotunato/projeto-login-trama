@@ -8,7 +8,7 @@ body {
     width: 100%;
     height: 100vh;
 
-    overflow: hidden;
+    overflow: auto;
 
     background: #000;
 
@@ -177,14 +177,14 @@ body {
 ========================= */
 
 .login-container {
-    position: fixed;
+    position: absolute;
 
     top: 63px;
     left: 32%;
 
     width: 37%;
 
-    height: calc(100vh - 63px);
+    min-height: calc(100vh - 63px);
 
     display: flex;
 
@@ -490,4 +490,63 @@ button:disabled:hover {
         margin-bottom: 45px;
     }
 
+}
+
+
+/* TELA DO CURSO */
+
+.curso-container {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    color: white;
+}
+
+.curso-container h1 {
+    margin-bottom: 10px;
+}
+
+.progresso-box {
+    margin: 30px 0;
+    padding: 20px;
+    background: #252525;
+    border-radius: 12px;
+}
+
+.progresso-barra {
+    width: 100%;
+    height: 15px;
+    background: #555;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+#progressoPreenchido {
+    width: 0%;
+    height: 100%;
+    background: #247A45;
+    transition: width 0.3s;
+}
+
+.unidades {
+    margin-top: 30px;
+}
+
+.unidade {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    margin: 12px 0;
+    background: #252525;
+    border-radius: 10px;
+}
+
+.unidade button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
 }

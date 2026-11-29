@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRAMA - Curso</title>
+    <link rel="stylesheet" href="projeto.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">TRAMA</div>
+        <div class="menu">
+            <a href="index.html">Voltar</a>
+        </div>
+    </header>
+
+    <main class="curso-container">
+
+        <h1>Meu curso</h1>
+        <p>Acompanhe seu desenvolvimento e conclua as unidades.</p>
+
+        <section class="progresso-box">
+            <h2>Meu progresso</h2>
+
+            <div class="progresso-barra">
+                <div id="progressoPreenchido"></div>
+            </div>
+
+            <p id="textoProgresso">0% concluído</p>
+        </section>
+
+        <section class="unidades">
+
+            <h2>Unidades do curso</h2>
+
+            <div class="unidade">
+                <span>Unidade 1 - Introdução</span>
+                <button class="botaoConcluir" data-unidade="1">
+                    Concluir
+                </button>
+            </div>
+
+            <div class="unidade">
+                <span>Unidade 2 - Conceitos básicos</span>
+                <button class="botaoConcluir" data-unidade="2">
+                    Concluir
+                </button>
+            </div>
+
+            <div class="unidade">
+                <span>Unidade 3 - Desenvolvimento</span>
+                <button class="botaoConcluir" data-unidade="3">
+                    Concluir
+                </button>
+            </div>
+
+            <div class="unidade">
+                <span>Unidade 4 - Avaliação final</span>
+                <button class="botaoConcluir" data-unidade="4">
+                    Concluir
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="curso.js"></script>
+
+</body>
+</html>
